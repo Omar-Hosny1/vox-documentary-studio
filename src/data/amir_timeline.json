@@ -1,0 +1,1746 @@
+{
+  "audioFile": "audio/amir.wav",
+  "fps": 30,
+  "durationSeconds": 91.36,
+  "totalFrames": 2741,
+  "alignmentMethod": "energy-peak-alignment",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "startSec": 0.0,
+      "endSec": 1.35,
+      "startFrame": 0,
+      "endFrame": 40,
+      "label": "Beat 01",
+      "spokenLine": "Imagine waking up"
+    },
+    {
+      "id": "scene-02",
+      "startSec": 1.35,
+      "endSec": 3.05,
+      "startFrame": 40,
+      "endFrame": 92,
+      "label": "Beat 02",
+      "spokenLine": "to find that a war"
+    },
+    {
+      "id": "scene-03",
+      "startSec": 3.05,
+      "endSec": 4.675,
+      "startFrame": 92,
+      "endFrame": 140,
+      "label": "Beat 03",
+      "spokenLine": "thousands of miles away"
+    },
+    {
+      "id": "scene-04",
+      "startSec": 4.675,
+      "endSec": 9.1,
+      "startFrame": 140,
+      "endFrame": 273,
+      "label": "Beat 04",
+      "spokenLine": "could suddenly make your gas, food, and electricity more expensive."
+    },
+    {
+      "id": "scene-05",
+      "startSec": 9.1,
+      "endSec": 13.55,
+      "startFrame": 273,
+      "endFrame": 406,
+      "label": "Beat 05",
+      "spokenLine": "That's what happened when the United States and Iran went to war."
+    },
+    {
+      "id": "scene-06",
+      "startSec": 13.55,
+      "endSec": 17.3,
+      "startFrame": 406,
+      "endFrame": 519,
+      "label": "Beat 06",
+      "spokenLine": "It started on February 28, 2026,"
+    },
+    {
+      "id": "scene-07",
+      "startSec": 17.3,
+      "endSec": 22.225,
+      "startFrame": 519,
+      "endFrame": 667,
+      "label": "Beat 07",
+      "spokenLine": "when American and Israeli forces launched massive strikes against Iran."
+    },
+    {
+      "id": "scene-08",
+      "startSec": 22.225,
+      "endSec": 24.95,
+      "startFrame": 667,
+      "endFrame": 748,
+      "label": "Beat 08",
+      "spokenLine": "Their targets included military bases,"
+    },
+    {
+      "id": "scene-09",
+      "startSec": 24.95,
+      "endSec": 26.1,
+      "startFrame": 748,
+      "endFrame": 783,
+      "label": "Beat 09",
+      "spokenLine": "missile systems,"
+    },
+    {
+      "id": "scene-10",
+      "startSec": 26.1,
+      "endSec": 28.85,
+      "startFrame": 783,
+      "endFrame": 866,
+      "label": "Beat 10",
+      "spokenLine": "and nuclear-related infrastructure."
+    },
+    {
+      "id": "scene-11",
+      "startSec": 28.85,
+      "endSec": 31.475,
+      "startFrame": 866,
+      "endFrame": 944,
+      "label": "Beat 11",
+      "spokenLine": "But Iran didn't simply surrender."
+    },
+    {
+      "id": "scene-12",
+      "startSec": 31.475,
+      "endSec": 34.175,
+      "startFrame": 944,
+      "endFrame": 1025,
+      "label": "Beat 12",
+      "spokenLine": "It retaliated with missiles and drones,"
+    },
+    {
+      "id": "scene-13",
+      "startSec": 34.175,
+      "endSec": 38.0,
+      "startFrame": 1025,
+      "endFrame": 1140,
+      "label": "Beat 13",
+      "spokenLine": "targeting American interests and allies across the Middle East."
+    },
+    {
+      "id": "scene-14",
+      "startSec": 38.0,
+      "endSec": 42.65,
+      "startFrame": 1140,
+      "endFrame": 1280,
+      "label": "Beat 14",
+      "spokenLine": "And then, Iran made a move that threatened the entire global economy."
+    },
+    {
+      "id": "scene-15",
+      "startSec": 42.65,
+      "endSec": 44.3,
+      "startFrame": 1280,
+      "endFrame": 1329,
+      "label": "Beat 15",
+      "spokenLine": "It turned its attention"
+    },
+    {
+      "id": "scene-16",
+      "startSec": 44.3,
+      "endSec": 46.3,
+      "startFrame": 1329,
+      "endFrame": 1389,
+      "label": "Beat 16",
+      "spokenLine": "to the Strait of Hormuz."
+    },
+    {
+      "id": "scene-17",
+      "startSec": 46.3,
+      "endSec": 51.325,
+      "startFrame": 1389,
+      "endFrame": 1540,
+      "label": "Beat 17",
+      "spokenLine": "This narrow waterway is one of the world's most important oil shipping routes."
+    },
+    {
+      "id": "scene-18",
+      "startSec": 51.325,
+      "endSec": 55.075,
+      "startFrame": 1540,
+      "endFrame": 1652,
+      "label": "Beat 18",
+      "spokenLine": "A huge share of global oil trade passes through it."
+    },
+    {
+      "id": "scene-19",
+      "startSec": 55.075,
+      "endSec": 57.825,
+      "startFrame": 1652,
+      "endFrame": 1735,
+      "label": "Beat 19",
+      "spokenLine": "By threatening ships and restricting traffic,"
+    },
+    {
+      "id": "scene-20",
+      "startSec": 57.825,
+      "endSec": 61.2,
+      "startFrame": 1735,
+      "endFrame": 1836,
+      "label": "Beat 20",
+      "spokenLine": "Iran gained something more powerful than another missile:"
+    },
+    {
+      "id": "scene-21",
+      "startSec": 61.2,
+      "endSec": 63.225,
+      "startFrame": 1836,
+      "endFrame": 1897,
+      "label": "Beat 21",
+      "spokenLine": "economic leverage."
+    },
+    {
+      "id": "scene-22",
+      "startSec": 63.225,
+      "endSec": 66.6,
+      "startFrame": 1897,
+      "endFrame": 1998,
+      "label": "Beat 22",
+      "spokenLine": "The United States responded with military operations"
+    },
+    {
+      "id": "scene-23",
+      "startSec": 66.6,
+      "endSec": 68.425,
+      "startFrame": 1998,
+      "endFrame": 2053,
+      "label": "Beat 23",
+      "spokenLine": "and a naval blockade."
+    },
+    {
+      "id": "scene-24",
+      "startSec": 68.425,
+      "endSec": 70.25,
+      "startFrame": 2053,
+      "endFrame": 2108,
+      "label": "Beat 24",
+      "spokenLine": "The ceasefire was reached,"
+    },
+    {
+      "id": "scene-25",
+      "startSec": 70.25,
+      "endSec": 73.9,
+      "startFrame": 2108,
+      "endFrame": 2217,
+      "label": "Beat 25",
+      "spokenLine": "but negotiations collapsed, and fighting returned."
+    },
+    {
+      "id": "scene-26",
+      "startSec": 73.9,
+      "endSec": 77.2,
+      "startFrame": 2217,
+      "endFrame": 2316,
+      "label": "Beat 26",
+      "spokenLine": "Now, both countries face a difficult question."
+    },
+    {
+      "id": "scene-27",
+      "startSec": 77.2,
+      "endSec": 81.375,
+      "startFrame": 2316,
+      "endFrame": 2441,
+      "label": "Beat 27",
+      "spokenLine": "How do you end a war when neither side wants to look defeated?"
+    },
+    {
+      "id": "scene-28",
+      "startSec": 81.375,
+      "endSec": 82.275,
+      "startFrame": 2441,
+      "endFrame": 2468,
+      "label": "Beat 28",
+      "spokenLine": "Because"
+    },
+    {
+      "id": "scene-29",
+      "startSec": 82.275,
+      "endSec": 85.625,
+      "startFrame": 2468,
+      "endFrame": 2569,
+      "label": "Beat 29",
+      "spokenLine": "this isn't just a war between America and Iran."
+    },
+    {
+      "id": "scene-30",
+      "startSec": 85.625,
+      "endSec": 89.025,
+      "startFrame": 2569,
+      "endFrame": 2671,
+      "label": "Beat 30",
+      "spokenLine": "It's a conflict that could reshape the entire Middle East,"
+    },
+    {
+      "id": "scene-31",
+      "startSec": 89.025,
+      "endSec": 91.36,
+      "startFrame": 2671,
+      "endFrame": 2741,
+      "label": "Beat 31",
+      "spokenLine": "and affect the rest of the world."
+    }
+  ],
+  "words": [
+    {
+      "word": "Imagine",
+      "startSec": 0.0,
+      "endSec": 0.537,
+      "startFrame": 0,
+      "endFrame": 16
+    },
+    {
+      "word": "waking",
+      "startSec": 0.537,
+      "endSec": 0.997,
+      "startFrame": 16,
+      "endFrame": 30
+    },
+    {
+      "word": "up",
+      "startSec": 0.997,
+      "endSec": 1.15,
+      "startFrame": 30,
+      "endFrame": 34
+    },
+    {
+      "word": "to",
+      "startSec": 1.55,
+      "endSec": 1.73,
+      "startFrame": 46,
+      "endFrame": 52
+    },
+    {
+      "word": "find",
+      "startSec": 1.73,
+      "endSec": 2.09,
+      "startFrame": 52,
+      "endFrame": 63
+    },
+    {
+      "word": "that",
+      "startSec": 2.09,
+      "endSec": 2.45,
+      "startFrame": 63,
+      "endFrame": 74
+    },
+    {
+      "word": "a",
+      "startSec": 2.45,
+      "endSec": 2.63,
+      "startFrame": 74,
+      "endFrame": 79
+    },
+    {
+      "word": "war",
+      "startSec": 2.63,
+      "endSec": 2.9,
+      "startFrame": 79,
+      "endFrame": 87
+    },
+    {
+      "word": "thousands",
+      "startSec": 3.2,
+      "endSec": 3.785,
+      "startFrame": 96,
+      "endFrame": 114
+    },
+    {
+      "word": "of",
+      "startSec": 3.785,
+      "endSec": 3.915,
+      "startFrame": 114,
+      "endFrame": 117
+    },
+    {
+      "word": "miles",
+      "startSec": 3.915,
+      "endSec": 4.24,
+      "startFrame": 117,
+      "endFrame": 127
+    },
+    {
+      "word": "away",
+      "startSec": 4.24,
+      "endSec": 4.5,
+      "startFrame": 127,
+      "endFrame": 135
+    },
+    {
+      "word": "could",
+      "startSec": 4.85,
+      "endSec": 5.2,
+      "startFrame": 146,
+      "endFrame": 156
+    },
+    {
+      "word": "suddenly",
+      "startSec": 5.2,
+      "endSec": 5.76,
+      "startFrame": 156,
+      "endFrame": 173
+    },
+    {
+      "word": "make",
+      "startSec": 5.76,
+      "endSec": 6.04,
+      "startFrame": 173,
+      "endFrame": 181
+    },
+    {
+      "word": "your",
+      "startSec": 6.04,
+      "endSec": 6.32,
+      "startFrame": 181,
+      "endFrame": 190
+    },
+    {
+      "word": "gas,",
+      "startSec": 6.32,
+      "endSec": 6.53,
+      "startFrame": 190,
+      "endFrame": 196
+    },
+    {
+      "word": "food,",
+      "startSec": 6.53,
+      "endSec": 6.81,
+      "startFrame": 196,
+      "endFrame": 204
+    },
+    {
+      "word": "and",
+      "startSec": 6.81,
+      "endSec": 7.02,
+      "startFrame": 204,
+      "endFrame": 211
+    },
+    {
+      "word": "electricity",
+      "startSec": 7.02,
+      "endSec": 7.79,
+      "startFrame": 211,
+      "endFrame": 234
+    },
+    {
+      "word": "more",
+      "startSec": 7.79,
+      "endSec": 8.07,
+      "startFrame": 234,
+      "endFrame": 242
+    },
+    {
+      "word": "expensive.",
+      "startSec": 8.07,
+      "endSec": 8.7,
+      "startFrame": 242,
+      "endFrame": 261
+    },
+    {
+      "word": "That's",
+      "startSec": 9.5,
+      "endSec": 9.908,
+      "startFrame": 285,
+      "endFrame": 297
+    },
+    {
+      "word": "what",
+      "startSec": 9.908,
+      "endSec": 10.179,
+      "startFrame": 297,
+      "endFrame": 305
+    },
+    {
+      "word": "happened",
+      "startSec": 10.179,
+      "endSec": 10.723,
+      "startFrame": 305,
+      "endFrame": 322
+    },
+    {
+      "word": "when",
+      "startSec": 10.723,
+      "endSec": 10.994,
+      "startFrame": 322,
+      "endFrame": 330
+    },
+    {
+      "word": "the",
+      "startSec": 10.994,
+      "endSec": 11.198,
+      "startFrame": 330,
+      "endFrame": 336
+    },
+    {
+      "word": "United",
+      "startSec": 11.198,
+      "endSec": 11.606,
+      "startFrame": 336,
+      "endFrame": 348
+    },
+    {
+      "word": "States",
+      "startSec": 11.606,
+      "endSec": 12.013,
+      "startFrame": 348,
+      "endFrame": 360
+    },
+    {
+      "word": "and",
+      "startSec": 12.013,
+      "endSec": 12.217,
+      "startFrame": 360,
+      "endFrame": 367
+    },
+    {
+      "word": "Iran",
+      "startSec": 12.217,
+      "endSec": 12.489,
+      "startFrame": 367,
+      "endFrame": 375
+    },
+    {
+      "word": "went",
+      "startSec": 12.489,
+      "endSec": 12.76,
+      "startFrame": 375,
+      "endFrame": 383
+    },
+    {
+      "word": "to",
+      "startSec": 12.76,
+      "endSec": 12.896,
+      "startFrame": 383,
+      "endFrame": 387
+    },
+    {
+      "word": "war.",
+      "startSec": 12.896,
+      "endSec": 13.1,
+      "startFrame": 387,
+      "endFrame": 393
+    },
+    {
+      "word": "It",
+      "startSec": 14.0,
+      "endSec": 14.244,
+      "startFrame": 420,
+      "endFrame": 427
+    },
+    {
+      "word": "started",
+      "startSec": 14.244,
+      "endSec": 15.098,
+      "startFrame": 427,
+      "endFrame": 453
+    },
+    {
+      "word": "on",
+      "startSec": 15.098,
+      "endSec": 15.342,
+      "startFrame": 453,
+      "endFrame": 460
+    },
+    {
+      "word": "February",
+      "startSec": 15.342,
+      "endSec": 16.318,
+      "startFrame": 460,
+      "endFrame": 490
+    },
+    {
+      "word": "28,",
+      "startSec": 16.318,
+      "endSec": 16.562,
+      "startFrame": 490,
+      "endFrame": 497
+    },
+    {
+      "word": "2026,",
+      "startSec": 16.562,
+      "endSec": 17.05,
+      "startFrame": 497,
+      "endFrame": 512
+    },
+    {
+      "word": "when",
+      "startSec": 17.55,
+      "endSec": 17.829,
+      "startFrame": 526,
+      "endFrame": 535
+    },
+    {
+      "word": "American",
+      "startSec": 17.829,
+      "endSec": 18.386,
+      "startFrame": 535,
+      "endFrame": 552
+    },
+    {
+      "word": "and",
+      "startSec": 18.386,
+      "endSec": 18.595,
+      "startFrame": 552,
+      "endFrame": 558
+    },
+    {
+      "word": "Israeli",
+      "startSec": 18.595,
+      "endSec": 19.083,
+      "startFrame": 558,
+      "endFrame": 572
+    },
+    {
+      "word": "forces",
+      "startSec": 19.083,
+      "endSec": 19.501,
+      "startFrame": 572,
+      "endFrame": 585
+    },
+    {
+      "word": "launched",
+      "startSec": 19.501,
+      "endSec": 20.058,
+      "startFrame": 585,
+      "endFrame": 602
+    },
+    {
+      "word": "massive",
+      "startSec": 20.058,
+      "endSec": 20.546,
+      "startFrame": 602,
+      "endFrame": 616
+    },
+    {
+      "word": "strikes",
+      "startSec": 20.546,
+      "endSec": 21.034,
+      "startFrame": 616,
+      "endFrame": 631
+    },
+    {
+      "word": "against",
+      "startSec": 21.034,
+      "endSec": 21.521,
+      "startFrame": 631,
+      "endFrame": 646
+    },
+    {
+      "word": "Iran.",
+      "startSec": 21.521,
+      "endSec": 21.8,
+      "startFrame": 646,
+      "endFrame": 654
+    },
+    {
+      "word": "Their",
+      "startSec": 22.65,
+      "endSec": 22.968,
+      "startFrame": 680,
+      "endFrame": 689
+    },
+    {
+      "word": "targets",
+      "startSec": 22.968,
+      "endSec": 23.414,
+      "startFrame": 689,
+      "endFrame": 702
+    },
+    {
+      "word": "included",
+      "startSec": 23.414,
+      "endSec": 23.923,
+      "startFrame": 702,
+      "endFrame": 718
+    },
+    {
+      "word": "military",
+      "startSec": 23.923,
+      "endSec": 24.432,
+      "startFrame": 718,
+      "endFrame": 733
+    },
+    {
+      "word": "bases,",
+      "startSec": 24.432,
+      "endSec": 24.75,
+      "startFrame": 733,
+      "endFrame": 742
+    },
+    {
+      "word": "missile",
+      "startSec": 25.15,
+      "endSec": 25.525,
+      "startFrame": 754,
+      "endFrame": 766
+    },
+    {
+      "word": "systems,",
+      "startSec": 25.525,
+      "endSec": 25.9,
+      "startFrame": 766,
+      "endFrame": 777
+    },
+    {
+      "word": "and",
+      "startSec": 26.3,
+      "endSec": 26.492,
+      "startFrame": 789,
+      "endFrame": 795
+    },
+    {
+      "word": "nuclear-related",
+      "startSec": 26.492,
+      "endSec": 27.453,
+      "startFrame": 795,
+      "endFrame": 824
+    },
+    {
+      "word": "infrastructure.",
+      "startSec": 27.453,
+      "endSec": 28.35,
+      "startFrame": 824,
+      "endFrame": 850
+    },
+    {
+      "word": "But",
+      "startSec": 29.35,
+      "endSec": 29.538,
+      "startFrame": 880,
+      "endFrame": 886
+    },
+    {
+      "word": "Iran",
+      "startSec": 29.538,
+      "endSec": 29.788,
+      "startFrame": 886,
+      "endFrame": 894
+    },
+    {
+      "word": "didn't",
+      "startSec": 29.788,
+      "endSec": 30.163,
+      "startFrame": 894,
+      "endFrame": 905
+    },
+    {
+      "word": "simply",
+      "startSec": 30.163,
+      "endSec": 30.538,
+      "startFrame": 905,
+      "endFrame": 916
+    },
+    {
+      "word": "surrender.",
+      "startSec": 30.538,
+      "endSec": 31.1,
+      "startFrame": 916,
+      "endFrame": 933
+    },
+    {
+      "word": "It",
+      "startSec": 31.85,
+      "endSec": 31.977,
+      "startFrame": 956,
+      "endFrame": 959
+    },
+    {
+      "word": "retaliated",
+      "startSec": 31.977,
+      "endSec": 32.614,
+      "startFrame": 959,
+      "endFrame": 978
+    },
+    {
+      "word": "with",
+      "startSec": 32.614,
+      "endSec": 32.868,
+      "startFrame": 978,
+      "endFrame": 986
+    },
+    {
+      "word": "missiles",
+      "startSec": 32.868,
+      "endSec": 33.377,
+      "startFrame": 986,
+      "endFrame": 1001
+    },
+    {
+      "word": "and",
+      "startSec": 33.377,
+      "endSec": 33.568,
+      "startFrame": 1001,
+      "endFrame": 1007
+    },
+    {
+      "word": "drones,",
+      "startSec": 33.568,
+      "endSec": 33.95,
+      "startFrame": 1007,
+      "endFrame": 1019
+    },
+    {
+      "word": "targeting",
+      "startSec": 34.4,
+      "endSec": 34.925,
+      "startFrame": 1032,
+      "endFrame": 1048
+    },
+    {
+      "word": "American",
+      "startSec": 34.925,
+      "endSec": 35.392,
+      "startFrame": 1048,
+      "endFrame": 1062
+    },
+    {
+      "word": "interests",
+      "startSec": 35.392,
+      "endSec": 35.917,
+      "startFrame": 1062,
+      "endFrame": 1078
+    },
+    {
+      "word": "and",
+      "startSec": 35.917,
+      "endSec": 36.092,
+      "startFrame": 1078,
+      "endFrame": 1083
+    },
+    {
+      "word": "allies",
+      "startSec": 36.092,
+      "endSec": 36.442,
+      "startFrame": 1083,
+      "endFrame": 1093
+    },
+    {
+      "word": "across",
+      "startSec": 36.442,
+      "endSec": 36.792,
+      "startFrame": 1093,
+      "endFrame": 1104
+    },
+    {
+      "word": "the",
+      "startSec": 36.792,
+      "endSec": 36.967,
+      "startFrame": 1104,
+      "endFrame": 1109
+    },
+    {
+      "word": "Middle",
+      "startSec": 36.967,
+      "endSec": 37.317,
+      "startFrame": 1109,
+      "endFrame": 1120
+    },
+    {
+      "word": "East.",
+      "startSec": 37.317,
+      "endSec": 37.55,
+      "startFrame": 1120,
+      "endFrame": 1126
+    },
+    {
+      "word": "And",
+      "startSec": 38.45,
+      "endSec": 38.65,
+      "startFrame": 1154,
+      "endFrame": 1160
+    },
+    {
+      "word": "then,",
+      "startSec": 38.65,
+      "endSec": 38.917,
+      "startFrame": 1160,
+      "endFrame": 1168
+    },
+    {
+      "word": "Iran",
+      "startSec": 38.917,
+      "endSec": 39.183,
+      "startFrame": 1168,
+      "endFrame": 1175
+    },
+    {
+      "word": "made",
+      "startSec": 39.183,
+      "endSec": 39.45,
+      "startFrame": 1175,
+      "endFrame": 1184
+    },
+    {
+      "word": "a",
+      "startSec": 39.45,
+      "endSec": 39.583,
+      "startFrame": 1184,
+      "endFrame": 1187
+    },
+    {
+      "word": "move",
+      "startSec": 39.583,
+      "endSec": 39.85,
+      "startFrame": 1187,
+      "endFrame": 1196
+    },
+    {
+      "word": "that",
+      "startSec": 39.85,
+      "endSec": 40.117,
+      "startFrame": 1196,
+      "endFrame": 1204
+    },
+    {
+      "word": "threatened",
+      "startSec": 40.117,
+      "endSec": 40.783,
+      "startFrame": 1204,
+      "endFrame": 1223
+    },
+    {
+      "word": "the",
+      "startSec": 40.783,
+      "endSec": 40.983,
+      "startFrame": 1223,
+      "endFrame": 1229
+    },
+    {
+      "word": "entire",
+      "startSec": 40.983,
+      "endSec": 41.383,
+      "startFrame": 1229,
+      "endFrame": 1241
+    },
+    {
+      "word": "global",
+      "startSec": 41.383,
+      "endSec": 41.783,
+      "startFrame": 1241,
+      "endFrame": 1253
+    },
+    {
+      "word": "economy.",
+      "startSec": 41.783,
+      "endSec": 42.25,
+      "startFrame": 1253,
+      "endFrame": 1268
+    },
+    {
+      "word": "It",
+      "startSec": 43.05,
+      "endSec": 43.16,
+      "startFrame": 1292,
+      "endFrame": 1295
+    },
+    {
+      "word": "turned",
+      "startSec": 43.16,
+      "endSec": 43.49,
+      "startFrame": 1295,
+      "endFrame": 1305
+    },
+    {
+      "word": "its",
+      "startSec": 43.49,
+      "endSec": 43.655,
+      "startFrame": 1305,
+      "endFrame": 1310
+    },
+    {
+      "word": "attention",
+      "startSec": 43.655,
+      "endSec": 44.15,
+      "startFrame": 1310,
+      "endFrame": 1324
+    },
+    {
+      "word": "to",
+      "startSec": 44.45,
+      "endSec": 44.603,
+      "startFrame": 1334,
+      "endFrame": 1338
+    },
+    {
+      "word": "the",
+      "startSec": 44.603,
+      "endSec": 44.832,
+      "startFrame": 1338,
+      "endFrame": 1345
+    },
+    {
+      "word": "Strait",
+      "startSec": 44.832,
+      "endSec": 45.289,
+      "startFrame": 1345,
+      "endFrame": 1359
+    },
+    {
+      "word": "of",
+      "startSec": 45.289,
+      "endSec": 45.442,
+      "startFrame": 1359,
+      "endFrame": 1363
+    },
+    {
+      "word": "Hormuz.",
+      "startSec": 45.442,
+      "endSec": 45.9,
+      "startFrame": 1363,
+      "endFrame": 1377
+    },
+    {
+      "word": "This",
+      "startSec": 46.7,
+      "endSec": 46.968,
+      "startFrame": 1401,
+      "endFrame": 1409
+    },
+    {
+      "word": "narrow",
+      "startSec": 46.968,
+      "endSec": 47.369,
+      "startFrame": 1409,
+      "endFrame": 1421
+    },
+    {
+      "word": "waterway",
+      "startSec": 47.369,
+      "endSec": 47.905,
+      "startFrame": 1421,
+      "endFrame": 1437
+    },
+    {
+      "word": "is",
+      "startSec": 47.905,
+      "endSec": 48.038,
+      "startFrame": 1437,
+      "endFrame": 1441
+    },
+    {
+      "word": "one",
+      "startSec": 48.038,
+      "endSec": 48.239,
+      "startFrame": 1441,
+      "endFrame": 1447
+    },
+    {
+      "word": "of",
+      "startSec": 48.239,
+      "endSec": 48.373,
+      "startFrame": 1447,
+      "endFrame": 1451
+    },
+    {
+      "word": "the",
+      "startSec": 48.373,
+      "endSec": 48.574,
+      "startFrame": 1451,
+      "endFrame": 1457
+    },
+    {
+      "word": "world's",
+      "startSec": 48.574,
+      "endSec": 49.042,
+      "startFrame": 1457,
+      "endFrame": 1471
+    },
+    {
+      "word": "most",
+      "startSec": 49.042,
+      "endSec": 49.31,
+      "startFrame": 1471,
+      "endFrame": 1479
+    },
+    {
+      "word": "important",
+      "startSec": 49.31,
+      "endSec": 49.912,
+      "startFrame": 1479,
+      "endFrame": 1497
+    },
+    {
+      "word": "oil",
+      "startSec": 49.912,
+      "endSec": 50.113,
+      "startFrame": 1497,
+      "endFrame": 1503
+    },
+    {
+      "word": "shipping",
+      "startSec": 50.113,
+      "endSec": 50.648,
+      "startFrame": 1503,
+      "endFrame": 1519
+    },
+    {
+      "word": "routes.",
+      "startSec": 50.648,
+      "endSec": 51.05,
+      "startFrame": 1519,
+      "endFrame": 1532
+    },
+    {
+      "word": "A",
+      "startSec": 51.6,
+      "endSec": 51.743,
+      "startFrame": 1548,
+      "endFrame": 1552
+    },
+    {
+      "word": "huge",
+      "startSec": 51.743,
+      "endSec": 52.029,
+      "startFrame": 1552,
+      "endFrame": 1561
+    },
+    {
+      "word": "share",
+      "startSec": 52.029,
+      "endSec": 52.386,
+      "startFrame": 1561,
+      "endFrame": 1572
+    },
+    {
+      "word": "of",
+      "startSec": 52.386,
+      "endSec": 52.529,
+      "startFrame": 1572,
+      "endFrame": 1576
+    },
+    {
+      "word": "global",
+      "startSec": 52.529,
+      "endSec": 52.957,
+      "startFrame": 1576,
+      "endFrame": 1589
+    },
+    {
+      "word": "oil",
+      "startSec": 52.957,
+      "endSec": 53.171,
+      "startFrame": 1589,
+      "endFrame": 1595
+    },
+    {
+      "word": "trade",
+      "startSec": 53.171,
+      "endSec": 53.529,
+      "startFrame": 1595,
+      "endFrame": 1606
+    },
+    {
+      "word": "passes",
+      "startSec": 53.529,
+      "endSec": 53.957,
+      "startFrame": 1606,
+      "endFrame": 1619
+    },
+    {
+      "word": "through",
+      "startSec": 53.957,
+      "endSec": 54.457,
+      "startFrame": 1619,
+      "endFrame": 1634
+    },
+    {
+      "word": "it.",
+      "startSec": 54.457,
+      "endSec": 54.6,
+      "startFrame": 1634,
+      "endFrame": 1638
+    },
+    {
+      "word": "By",
+      "startSec": 55.55,
+      "endSec": 55.655,
+      "startFrame": 1666,
+      "endFrame": 1670
+    },
+    {
+      "word": "threatening",
+      "startSec": 55.655,
+      "endSec": 56.233,
+      "startFrame": 1670,
+      "endFrame": 1687
+    },
+    {
+      "word": "ships",
+      "startSec": 56.233,
+      "endSec": 56.496,
+      "startFrame": 1687,
+      "endFrame": 1695
+    },
+    {
+      "word": "and",
+      "startSec": 56.496,
+      "endSec": 56.654,
+      "startFrame": 1695,
+      "endFrame": 1700
+    },
+    {
+      "word": "restricting",
+      "startSec": 56.654,
+      "endSec": 57.232,
+      "startFrame": 1700,
+      "endFrame": 1717
+    },
+    {
+      "word": "traffic,",
+      "startSec": 57.232,
+      "endSec": 57.6,
+      "startFrame": 1717,
+      "endFrame": 1728
+    },
+    {
+      "word": "Iran",
+      "startSec": 58.05,
+      "endSec": 58.279,
+      "startFrame": 1742,
+      "endFrame": 1748
+    },
+    {
+      "word": "gained",
+      "startSec": 58.279,
+      "endSec": 58.621,
+      "startFrame": 1748,
+      "endFrame": 1759
+    },
+    {
+      "word": "something",
+      "startSec": 58.621,
+      "endSec": 59.136,
+      "startFrame": 1759,
+      "endFrame": 1774
+    },
+    {
+      "word": "more",
+      "startSec": 59.136,
+      "endSec": 59.364,
+      "startFrame": 1774,
+      "endFrame": 1781
+    },
+    {
+      "word": "powerful",
+      "startSec": 59.364,
+      "endSec": 59.821,
+      "startFrame": 1781,
+      "endFrame": 1795
+    },
+    {
+      "word": "than",
+      "startSec": 59.821,
+      "endSec": 60.05,
+      "startFrame": 1795,
+      "endFrame": 1802
+    },
+    {
+      "word": "another",
+      "startSec": 60.05,
+      "endSec": 60.45,
+      "startFrame": 1802,
+      "endFrame": 1814
+    },
+    {
+      "word": "missile:",
+      "startSec": 60.45,
+      "endSec": 60.85,
+      "startFrame": 1814,
+      "endFrame": 1826
+    },
+    {
+      "word": "economic",
+      "startSec": 61.55,
+      "endSec": 62.125,
+      "startFrame": 1846,
+      "endFrame": 1864
+    },
+    {
+      "word": "leverage.",
+      "startSec": 62.125,
+      "endSec": 62.7,
+      "startFrame": 1864,
+      "endFrame": 1881
+    },
+    {
+      "word": "The",
+      "startSec": 63.75,
+      "endSec": 63.926,
+      "startFrame": 1912,
+      "endFrame": 1918
+    },
+    {
+      "word": "United",
+      "startSec": 63.926,
+      "endSec": 64.278,
+      "startFrame": 1918,
+      "endFrame": 1928
+    },
+    {
+      "word": "States",
+      "startSec": 64.278,
+      "endSec": 64.63,
+      "startFrame": 1928,
+      "endFrame": 1939
+    },
+    {
+      "word": "responded",
+      "startSec": 64.63,
+      "endSec": 65.159,
+      "startFrame": 1939,
+      "endFrame": 1955
+    },
+    {
+      "word": "with",
+      "startSec": 65.159,
+      "endSec": 65.393,
+      "startFrame": 1955,
+      "endFrame": 1962
+    },
+    {
+      "word": "military",
+      "startSec": 65.393,
+      "endSec": 65.863,
+      "startFrame": 1962,
+      "endFrame": 1976
+    },
+    {
+      "word": "operations",
+      "startSec": 65.863,
+      "endSec": 66.45,
+      "startFrame": 1976,
+      "endFrame": 1994
+    },
+    {
+      "word": "and",
+      "startSec": 66.75,
+      "endSec": 66.958,
+      "startFrame": 2002,
+      "endFrame": 2009
+    },
+    {
+      "word": "a",
+      "startSec": 66.958,
+      "endSec": 67.097,
+      "startFrame": 2009,
+      "endFrame": 2013
+    },
+    {
+      "word": "naval",
+      "startSec": 67.097,
+      "endSec": 67.444,
+      "startFrame": 2013,
+      "endFrame": 2023
+    },
+    {
+      "word": "blockade.",
+      "startSec": 67.444,
+      "endSec": 68.0,
+      "startFrame": 2023,
+      "endFrame": 2040
+    },
+    {
+      "word": "The",
+      "startSec": 68.85,
+      "endSec": 69.014,
+      "startFrame": 2066,
+      "endFrame": 2070
+    },
+    {
+      "word": "ceasefire",
+      "startSec": 69.014,
+      "endSec": 69.505,
+      "startFrame": 2070,
+      "endFrame": 2085
+    },
+    {
+      "word": "was",
+      "startSec": 69.505,
+      "endSec": 69.668,
+      "startFrame": 2085,
+      "endFrame": 2090
+    },
+    {
+      "word": "reached,",
+      "startSec": 69.668,
+      "endSec": 70.05,
+      "startFrame": 2090,
+      "endFrame": 2102
+    },
+    {
+      "word": "but",
+      "startSec": 70.45,
+      "endSec": 70.656,
+      "startFrame": 2114,
+      "endFrame": 2120
+    },
+    {
+      "word": "negotiations",
+      "startSec": 70.656,
+      "endSec": 71.479,
+      "startFrame": 2120,
+      "endFrame": 2144
+    },
+    {
+      "word": "collapsed,",
+      "startSec": 71.479,
+      "endSec": 72.097,
+      "startFrame": 2144,
+      "endFrame": 2163
+    },
+    {
+      "word": "and",
+      "startSec": 72.097,
+      "endSec": 72.302,
+      "startFrame": 2163,
+      "endFrame": 2169
+    },
+    {
+      "word": "fighting",
+      "startSec": 72.302,
+      "endSec": 72.851,
+      "startFrame": 2169,
+      "endFrame": 2186
+    },
+    {
+      "word": "returned.",
+      "startSec": 72.851,
+      "endSec": 73.4,
+      "startFrame": 2186,
+      "endFrame": 2202
+    },
+    {
+      "word": "Now,",
+      "startSec": 74.4,
+      "endSec": 74.585,
+      "startFrame": 2232,
+      "endFrame": 2238
+    },
+    {
+      "word": "both",
+      "startSec": 74.585,
+      "endSec": 74.831,
+      "startFrame": 2238,
+      "endFrame": 2245
+    },
+    {
+      "word": "countries",
+      "startSec": 74.831,
+      "endSec": 75.385,
+      "startFrame": 2245,
+      "endFrame": 2262
+    },
+    {
+      "word": "face",
+      "startSec": 75.385,
+      "endSec": 75.631,
+      "startFrame": 2262,
+      "endFrame": 2269
+    },
+    {
+      "word": "a",
+      "startSec": 75.631,
+      "endSec": 75.754,
+      "startFrame": 2269,
+      "endFrame": 2273
+    },
+    {
+      "word": "difficult",
+      "startSec": 75.754,
+      "endSec": 76.308,
+      "startFrame": 2273,
+      "endFrame": 2289
+    },
+    {
+      "word": "question.",
+      "startSec": 76.308,
+      "endSec": 76.8,
+      "startFrame": 2289,
+      "endFrame": 2304
+    },
+    {
+      "word": "How",
+      "startSec": 77.6,
+      "endSec": 77.801,
+      "startFrame": 2328,
+      "endFrame": 2334
+    },
+    {
+      "word": "do",
+      "startSec": 77.801,
+      "endSec": 77.935,
+      "startFrame": 2334,
+      "endFrame": 2338
+    },
+    {
+      "word": "you",
+      "startSec": 77.935,
+      "endSec": 78.136,
+      "startFrame": 2338,
+      "endFrame": 2344
+    },
+    {
+      "word": "end",
+      "startSec": 78.136,
+      "endSec": 78.337,
+      "startFrame": 2344,
+      "endFrame": 2350
+    },
+    {
+      "word": "a",
+      "startSec": 78.337,
+      "endSec": 78.471,
+      "startFrame": 2350,
+      "endFrame": 2354
+    },
+    {
+      "word": "war",
+      "startSec": 78.471,
+      "endSec": 78.672,
+      "startFrame": 2354,
+      "endFrame": 2360
+    },
+    {
+      "word": "when",
+      "startSec": 78.672,
+      "endSec": 78.94,
+      "startFrame": 2360,
+      "endFrame": 2368
+    },
+    {
+      "word": "neither",
+      "startSec": 78.94,
+      "endSec": 79.409,
+      "startFrame": 2368,
+      "endFrame": 2382
+    },
+    {
+      "word": "side",
+      "startSec": 79.409,
+      "endSec": 79.677,
+      "startFrame": 2382,
+      "endFrame": 2390
+    },
+    {
+      "word": "wants",
+      "startSec": 79.677,
+      "endSec": 80.012,
+      "startFrame": 2390,
+      "endFrame": 2400
+    },
+    {
+      "word": "to",
+      "startSec": 80.012,
+      "endSec": 80.146,
+      "startFrame": 2400,
+      "endFrame": 2404
+    },
+    {
+      "word": "look",
+      "startSec": 80.146,
+      "endSec": 80.414,
+      "startFrame": 2404,
+      "endFrame": 2412
+    },
+    {
+      "word": "defeated?",
+      "startSec": 80.414,
+      "endSec": 80.95,
+      "startFrame": 2412,
+      "endFrame": 2428
+    },
+    {
+      "word": "Because",
+      "startSec": 81.8,
+      "endSec": 82.1,
+      "startFrame": 2454,
+      "endFrame": 2463
+    },
+    {
+      "word": "this",
+      "startSec": 82.45,
+      "endSec": 82.737,
+      "startFrame": 2474,
+      "endFrame": 2482
+    },
+    {
+      "word": "isn't",
+      "startSec": 82.737,
+      "endSec": 83.096,
+      "startFrame": 2482,
+      "endFrame": 2493
+    },
+    {
+      "word": "just",
+      "startSec": 83.096,
+      "endSec": 83.383,
+      "startFrame": 2493,
+      "endFrame": 2501
+    },
+    {
+      "word": "a",
+      "startSec": 83.383,
+      "endSec": 83.527,
+      "startFrame": 2501,
+      "endFrame": 2506
+    },
+    {
+      "word": "war",
+      "startSec": 83.527,
+      "endSec": 83.742,
+      "startFrame": 2506,
+      "endFrame": 2512
+    },
+    {
+      "word": "between",
+      "startSec": 83.742,
+      "endSec": 84.245,
+      "startFrame": 2512,
+      "endFrame": 2527
+    },
+    {
+      "word": "America",
+      "startSec": 84.245,
+      "endSec": 84.747,
+      "startFrame": 2527,
+      "endFrame": 2542
+    },
+    {
+      "word": "and",
+      "startSec": 84.747,
+      "endSec": 84.963,
+      "startFrame": 2542,
+      "endFrame": 2549
+    },
+    {
+      "word": "Iran.",
+      "startSec": 84.963,
+      "endSec": 85.25,
+      "startFrame": 2549,
+      "endFrame": 2558
+    },
+    {
+      "word": "It's",
+      "startSec": 86.0,
+      "endSec": 86.224,
+      "startFrame": 2580,
+      "endFrame": 2587
+    },
+    {
+      "word": "a",
+      "startSec": 86.224,
+      "endSec": 86.337,
+      "startFrame": 2587,
+      "endFrame": 2590
+    },
+    {
+      "word": "conflict",
+      "startSec": 86.337,
+      "endSec": 86.786,
+      "startFrame": 2590,
+      "endFrame": 2604
+    },
+    {
+      "word": "that",
+      "startSec": 86.786,
+      "endSec": 87.01,
+      "startFrame": 2604,
+      "endFrame": 2610
+    },
+    {
+      "word": "could",
+      "startSec": 87.01,
+      "endSec": 87.291,
+      "startFrame": 2610,
+      "endFrame": 2619
+    },
+    {
+      "word": "reshape",
+      "startSec": 87.291,
+      "endSec": 87.684,
+      "startFrame": 2619,
+      "endFrame": 2631
+    },
+    {
+      "word": "the",
+      "startSec": 87.684,
+      "endSec": 87.852,
+      "startFrame": 2631,
+      "endFrame": 2636
+    },
+    {
+      "word": "entire",
+      "startSec": 87.852,
+      "endSec": 88.189,
+      "startFrame": 2636,
+      "endFrame": 2646
+    },
+    {
+      "word": "Middle",
+      "startSec": 88.189,
+      "endSec": 88.526,
+      "startFrame": 2646,
+      "endFrame": 2656
+    },
+    {
+      "word": "East,",
+      "startSec": 88.526,
+      "endSec": 88.75,
+      "startFrame": 2656,
+      "endFrame": 2662
+    },
+    {
+      "word": "and",
+      "startSec": 89.3,
+      "endSec": 89.496,
+      "startFrame": 2679,
+      "endFrame": 2685
+    },
+    {
+      "word": "affect",
+      "startSec": 89.496,
+      "endSec": 89.888,
+      "startFrame": 2685,
+      "endFrame": 2697
+    },
+    {
+      "word": "the",
+      "startSec": 89.888,
+      "endSec": 90.085,
+      "startFrame": 2697,
+      "endFrame": 2703
+    },
+    {
+      "word": "rest",
+      "startSec": 90.085,
+      "endSec": 90.346,
+      "startFrame": 2703,
+      "endFrame": 2710
+    },
+    {
+      "word": "of",
+      "startSec": 90.346,
+      "endSec": 90.477,
+      "startFrame": 2710,
+      "endFrame": 2714
+    },
+    {
+      "word": "the",
+      "startSec": 90.477,
+      "endSec": 90.673,
+      "startFrame": 2714,
+      "endFrame": 2720
+    },
+    {
+      "word": "world.",
+      "startSec": 90.673,
+      "endSec": 91.0,
+      "startFrame": 2720,
+      "endFrame": 2730
+    }
+  ]
+}

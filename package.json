@@ -1,0 +1,32 @@
+{
+  "name": "vox-documentary-studio",
+  "version": "1.0.0",
+  "description": "Broadcast-grade Vox & archival documentary motion graphics in Remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render GhostArmy out/final.mp4",
+    "build:demo": "remotion render VoxDemo out/demo.mp4",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit",
+    "inspect": "python scripts/inspect_assets.py",
+    "analyze-audio": "python scripts/analyze_audio.py",
+    "remove-bg": "python scripts/remove_bg.py",
+    "new-video": "node scripts/new_project.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/sfx": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}
